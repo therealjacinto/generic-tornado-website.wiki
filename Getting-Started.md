@@ -1,8 +1,10 @@
 ## What to install
 
-When setting up tornado, you need to install it via pip. Also, you should install [PyJWT](https://pypi.python.org/pypi/PyJWT/1.4.0), which is used for Google Authentification. As stated on the PyJWT page, you also need to install [cryptography](https://pypi.python.org/pypi/cryptography/1.3.1).
+After installing python 3.X, install [tornado](https://pypi.python.org/pypi/tornado/4.3) by opening the command prompt as administrator and executing `pip install tornado`. 
 
-You also need to install SQLAlchemy to setup the database to store users in. Install from via the command prompt (run as administrator) and execute `pip install SQLAlchemy`.
+Next, install [PyJWT](https://pypi.python.org/pypi/PyJWT/1.4.0), by executing `pip install PyJWT'. PyJWT is used for Google Authentification. As stated on the PyJWT page, you also need to install [cryptography](https://pypi.python.org/pypi/cryptography/1.3.1) by executing `pip install cyrptography`.
+
+For databasing, we use SQLAlchemy. Install by executing `pip install SQLAlchemy`.
 
 ## What to do
 
