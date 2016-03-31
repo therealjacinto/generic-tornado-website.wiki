@@ -2,7 +2,7 @@
 
 After installing python 3.X, install [tornado](https://pypi.python.org/pypi/tornado/4.3) by opening the command prompt as administrator and executing `pip install tornado`. 
 
-Next, install [PyJWT](https://pypi.python.org/pypi/PyJWT/1.4.0), by executing `pip install PyJWT`. PyJWT is used for Google Authentification. As stated on the PyJWT page, you also need to install [cryptography](https://pypi.python.org/pypi/cryptography/1.3.1) by executing `pip install cyrptography`.
+Next, install [PyJWT](https://pypi.python.org/pypi/PyJWT/1.4.0), by executing `pip install PyJWT`. PyJWT is used for Google Authentification. As stated on the PyJWT page, you also need to install [cryptography](https://pypi.python.org/pypi/cryptography/1.3.1) by executing `pip install cryptography`.
 
 For databasing, we use SQLAlchemy. Install by executing `pip install SQLAlchemy`.
 
