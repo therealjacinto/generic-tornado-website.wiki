@@ -20,4 +20,5 @@ Once everything is installed, there are a couple things you will need to setup f
 TODO
 3. Database (optional): if you are planning to connect this to a database, do so via the `engine = create_engine('sqlite:///:memory:', echo=True)` line in `main.py`. Otherwise, it is currently setup to save the database in your local memory.
 
+### Deployment
 Once everything is setup, you can deploy your application. On windows, you can do this by opening your command prompt, navigating to the directory that contains `main.py` using the `cd` command, and executing `python main.py`. Once the server has been activated, navigate to `localhost:8888` using your web browser and you should see the login page.
