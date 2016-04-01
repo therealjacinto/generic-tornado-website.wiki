@@ -8,3 +8,6 @@ There are a few key features I included that every private website requires:
 * Cookie creation: The login system verifies if a user is logged in or not through secure cookies. The user is not allowed to access any files or pages in the website unless they are logged in. If they are not logged in, they are redirected to login page. These cookies can also be used for websockets.
 
 In summary, the aim of this project is to provide a generic, login-required website that provides minimal effort to setup and is geared towards people who are unfamiliar with tornado as a back-end or who want to set something up quickly.
+
+### Note:
+I have made an effort to comment all the python code in this repository. Please go through all the code so that you understand what each line does and why it is necessary. This will help you in modifying this repository to your particular needs.
