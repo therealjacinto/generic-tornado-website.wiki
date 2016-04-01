@@ -15,9 +15,11 @@ After installing Python, we will need to install the required libraries to run o
 ### Setup
 
 Once everything is installed, there are a couple things you will need to setup for the code to work properly:
+
 1. In order to use Google OAuth 2.0, you will need to create a client ID using your own Google account so that Google will know who is requesting keys. This can be done by navigating to [console.developers.google.com](console.developers.google.com), clicking on "Credentials" under "API Manager" on the left-hand pane (if this is your first project you will need to follow steps to create a new project) , then in the "Credentials" sub-menu, create an "OAuth client ID" by clicking the "Create credentials" drop-down menu. You will need to add `localhost:8888/login/google` to the list of "Authorized redirect URIs" (this basically tells Google the path in your application that users are redirected to after they have authenticated with Google. If you are not using this repository on a development machine, or are planning to use another port other than 8888, this will need to reflect that). Once your ID has been created, you will need the Client ID and Client secret values.
-2. Create a `settings.py` file and save it to the top level directory: Currently, my settings file is included in the gitignore file so that I can hide things like my cookie-secret and the Google OAuth 2.0 Client ID credentials. The settings file is just a file with the necessary import commands and a dictionary of settings. It should look like this:
-TODO
+
+2. Create a `settings.py` file and save it to the top level directory: Currently, my settings file is included in the gitignore file so that I can hide things like my cookie-secret and the Google OAuth 2.0 Client ID credentials. The settings file is just a file with the necessary import commands and a dictionary of settings. It should look like this: TODO
+
 3. Database (optional): if you are planning to connect this to a database, do so via the `engine = create_engine('sqlite:///:memory:', echo=True)` line in `main.py`. Otherwise, it is currently setup to save the database in your local memory.
 
 ### Deployment
