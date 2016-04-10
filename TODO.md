@@ -12,3 +12,4 @@ There are a few things left for me to do in order to complete the project, but o
 * Put files in proper static/templates folders
 * xsrf_cookies
 * rename FIBApplication to Application or app
+* add settings.py example on wiki
