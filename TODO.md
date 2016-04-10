@@ -7,7 +7,6 @@ There are a few things left for me to do in order to complete the project, but o
 * Separate classes into other files to clean up main.py
 * Turn off logging
 * Comment code
-* Remove unused code rewrites in BaseHandler
 * Modify readme so that it mimics the wiki
 * Put files in proper static/templates folders
 * xsrf_cookies
