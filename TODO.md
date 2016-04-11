@@ -2,7 +2,6 @@ There are a few things left for me to do in order to complete the project, but o
 
 ### Features to incorporate
 * Chat application: on the main menu page, I want to implement a chat box that uses tornado web-sockets to send messages back and forth between users and the server. 
-* Remove fancy login page: Currently, the login page is not generic, and should therefore be switched to just a plain html page with no styles added.
 * Separate classes into other files to clean up main.py
 * Turn off logging
 * Comment code
