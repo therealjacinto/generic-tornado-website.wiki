@@ -18,4 +18,6 @@ credentials = user.step2_exchange(auth_code)
 credentials.revoke(httplib2.Http())
 ```
 
+https://github.com/MatsDahlberg/phdCourse/blob/b7cf3179a43196b1841df5ec00c900fdf5ad37e1/util.py
+
 * Verify that database only exists once for everyone and not once per individual.
