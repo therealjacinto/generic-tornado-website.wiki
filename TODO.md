@@ -9,3 +9,4 @@ There are a few things left for me to do in order to complete the project, but o
 * xsrf_cookies
 * verify oauth token
 * add settings.py example on wiki
+* logout of google when you logout of webpage (https://developers.google.com/identity/protocols/OAuth2WebServer#offline)
