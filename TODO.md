@@ -15,8 +15,7 @@ Maybe this will work under `post(self):`
 ```python
 auth_code = self.get_argument('code')
 credentials = user.step2_exchange(auth_code)
-json_credentials = credentials.to_json()
-json_credentials.revoke(httplib2.Http())
+credentials.revoke(httplib2.Http())
 ```
 
 * Verify that database only exists once for everyone and not once per individual.
