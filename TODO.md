@@ -1,7 +1,6 @@
 There are a few things left for me to do in order to complete the project, but once done, this project will no longer be maintained.
 
 ### Features to incorporate
-* Chat application: on the main menu page, I want to implement a chat box that uses tornado web-sockets to send messages back and forth between users and the server. 
 * Separate classes into other files to clean up main.py
 * Turn off logging
 * Comment code
