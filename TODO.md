@@ -7,5 +7,5 @@ There are a few things left for me to do in order to complete the project, but o
 * Modify readme so that it mimics the wiki
 * Put files in proper static/templates folders
 * xsrf_cookies
+* verify oauth token
 * add settings.py example on wiki
-* is there a way to cancel google oauth when you logout?
