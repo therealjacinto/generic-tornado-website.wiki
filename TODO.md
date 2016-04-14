@@ -6,8 +6,5 @@ There are a few things left for me to do in order to complete the project, but o
 * Comment code
 * Modify readme so that it mimics the wiki
 * Put files in proper static/templates folders
-* xsrf_cookies
 * verify oauth token
 * add settings.py example on wiki
-* logout of google when you logout of webpage
-* Verify that database only exists once for everyone and not once per individual.
