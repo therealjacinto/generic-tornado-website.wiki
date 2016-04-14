@@ -39,3 +39,6 @@ line in `main.py`. Otherwise, it is currently setup to save the database in your
 
 ### Deployment
 Once everything is setup, you can deploy your application. On windows, you can do this by opening your command prompt, navigating to the directory that contains `main.py` using the `cd` command, and executing `python main.py`. Once the server has been activated, navigate to `localhost:8888` using your web browser and you should see the login page.
+
+### Note
+It is important to note that this is an http server, not an https server. It would be a good idea to use https since you are using sensitive google account information. All this requires is for you to add in your SSL certificate option as demonstrated [here](http://stackoverflow.com/a/18307308).
