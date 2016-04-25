@@ -4,13 +4,13 @@ Read the following if you intend to download the repository and set it up on a d
 
 I developed this repository on Windows, however because of the nature of Python, setup and implementation should be the same across all platforms. 
 
-The back-end is written entirely in Python 3, and thus requires you to install the latest version [here](https://www.python.org/downloads/). If you are unfamiliar with Python, I recommend going through the tutorials on their [website](https://docs.python.org/3/tutorial/index.html) as this project is not for beginner Python users.
+The back-end is written entirely in Python 3 (for this project, I used Python 3.5.1), and thus requires you to install the latest version [here](https://www.python.org/downloads/). If you are unfamiliar with Python, I recommend going through the tutorials on their [website](https://docs.python.org/3/tutorial/index.html) as this project is not for beginner Python users.
 
 After installing Python, we will need to install the required libraries to run our code. This repository requires 2 libraries, which are installed using `pip`. On windows, this can be done by opening the command prompt as an administrator, and running `pip install [library]` where [library] is the library you want to install (for example, when you install the tornado library, you would execute `pip install tornado` in the command prompt). The libraries required are:
-* [tornado](https://pypi.python.org/pypi/tornado): web back-end framework
-* [PyJWT](https://pypi.python.org/pypi/PyJWT): used to decrypt the google oauth2 keys
-* [cryptography](https://pypi.python.org/pypi/cryptography): used by PyJWT to decrypt RSA signatures
-* [SQLAlchemy](https://pypi.python.org/pypi/SQLAlchemy): database toolkit for storing users
+* [tornado](https://pypi.python.org/pypi/tornado): web back-end framework (used version 4.3 in this project)
+* [PyJWT](https://pypi.python.org/pypi/PyJWT): used to decrypt the google oauth2 keys (used version 1.4.0 in this project)
+* [cryptography](https://pypi.python.org/pypi/cryptography): used by PyJWT to decrypt RSA signatures (used version 1.3.1 in this project)
+* [SQLAlchemy](https://pypi.python.org/pypi/SQLAlchemy): database toolkit for storing users (used version 1.0.12 in this project)
 
 ### Setup
 
