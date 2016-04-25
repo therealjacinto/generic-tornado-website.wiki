@@ -24,10 +24,14 @@ Once everything is installed, there are a couple things you will need to setup f
   
   settings = {
       "cookie_secret": "generate_own_random_value", # For secure cookies
-      "login_url": "/login", # For the @tornado.web.authenticated decorator
+      "login_url": "/login",  # For the @tornado.web.authenticated decorator
       "google_oauth": {"key": "[Client ID]", "secret": "[Client secret]"}, # Google developer console credential
-      "redirect_uri": "http://localhost:8888/login/google", # Should match what you have in Google developer console
-      "xsrf_cookies": True # To prevent cross-site request forgery
+      "redirect_uri": "http://localhost:8888/login/google",  # Should match what you have in Google developer console
+      "xsrf_cookies": True,  # To prevent cross-site request forgery
+      "template_path": os.path.join(os.path.dirname(__file__), "templates"),  # Contains html files
+      "static_path": os.path.join(os.path.dirname(__file__), "static")  # Contains static files, such as .css or .js. Not
+                                                                      # necessary for this project. For more information
+                                                                      # on templates and static files, see tornado docs.
   }
   ```
 
